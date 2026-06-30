@@ -75,11 +75,12 @@ for %%i in ("%mus%\*") do (
     ) else ( if "!f!"=="tenna_battle.ogg" ( echo Skipping "!mus!\!f!"
     ) else ( if "!f!"=="board4_rhythm.ogg" ( echo Skipping "!mus!\!f!"
     ) else ( if "!f!"=="kris_piano_lower.ogg" ( echo Skipping "!mus!\!f!"
+    ) else ( if "!f!"=="Flowerman_Arrangement.ogg" ( echo Skipping "!mus!\!f!"
     ) else (
         echo Uninstalling !mus!\!f!
         del "!mus!\!f!"
         copy /y "!mus!\_!f!" "!mus!\!f!"> nul && del "!mus!\_!f!"
-    )))))))
+    ))))))))
 )
 
 del "%mus%\musicmod_installed.txt"
